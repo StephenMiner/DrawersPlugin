@@ -1,0 +1,6 @@
+name: Drawers
+version: '${project.version}'
+main: me.stephenminer.drawers.Drawers
+api-version: '1.18'
+commands:
+  drawergive:

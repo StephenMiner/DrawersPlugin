@@ -1,0 +1,3 @@
+base-stack-storage: 32
+hold-items-on-break: true
+lock-material: "minecraft:honeycomb"
